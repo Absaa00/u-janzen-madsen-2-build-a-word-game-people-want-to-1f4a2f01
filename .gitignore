@@ -1,0 +1,5 @@
+# VOWEL VOID — local ignores (build outputs only, never the game).
+/output/
+node_modules/
+.DS_Store
+*.log
